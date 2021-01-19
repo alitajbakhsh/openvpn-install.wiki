@@ -1,4 +1,4 @@
-**### # install openvpn on UBUNTU**
+# Install openvpn on UBUNTU**
 
 
 
@@ -11,14 +11,14 @@ first run this command as root:
 
 
 
-then run this command:
+# then run this command:
 
 `
 ./openvpn-install.sh
 `
 
 
-then you have to answer some questions or leave them to their default values like below:
+# then you have to answer some questions or leave them to their default values like below:
 
 APPROVE_INSTALL=y
 APPROVE_IP=y
@@ -31,15 +31,16 @@ CUSTOMIZE_ENC=n
 CLIENT=clientname
 PASS=1
 
-after that you can choose to:
+# after that you can choose to:
 
 1: Add a client
 2: Remove a client
 3: uninstall Ovpn
 
-after you created a user just install Filezilla and download the client that you created it and use it.
+# after you created a user just install Filezilla and download the client that you created it and use it.
 
-to go back to the create USER menu just run the command below again: 
+
+#to go back to the create USER menu just run the command below again: 
 
 `
 ./openvpn-install.sh
