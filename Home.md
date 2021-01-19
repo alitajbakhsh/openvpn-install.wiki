@@ -40,7 +40,7 @@ PASS=1
 # after you created a user just install Filezilla and download the client that you created it and use it.
 
 
-#to go back to the create USER menu just run the command below again: 
+# to go back to the create USER menu just run the command below again: 
 
 `
 ./openvpn-install.sh
